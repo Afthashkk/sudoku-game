@@ -1,0 +1,11 @@
+{
+  "name": "Sudoku Studio",
+  "short_name": "Sudoku",
+  "description": "A beautiful Sudoku game with daily challenges and offline play.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f2ff",
+  "theme_color": "#f5f2ff",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
